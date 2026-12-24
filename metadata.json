@@ -1,0 +1,6 @@
+{
+  "name": "The Planner - AI Creator Campaign Strategist",
+  "description": "AI-powered social media creator campaign planning, budget allocation, trend scouting, and influencer auditing suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
